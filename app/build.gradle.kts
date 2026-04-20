@@ -54,10 +54,17 @@ android {
     buildFeatures {
         compose = true
     }
+    // Only ship ARM ABIs — covers 99%+ of real Android devices.
+    // x86/x86_64 are emulator-only; dropping them cuts ~60MB from the APK.
+    defaultConfig {
+        ndk {
+            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+        }
+    }
+
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
-            // Linphone ships multiple native libs — pick first on conflict
             jniLibs.pickFirsts += "**/*.so"
         }
     }
