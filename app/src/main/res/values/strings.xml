@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">VoIP Associates</string>
+
+    <!-- Login -->
+    <string name="login_title">VoIP Associates</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_password_show">Show password</string>
+    <string name="login_password_hide">Hide password</string>
+    <string name="login_server">Server</string>
+    <string name="login_connect">Connect</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="login_register_now">Register Now</string>
+
+    <!-- Add / Edit Account -->
+    <string name="account_add_title">Add Account</string>
+    <string name="account_edit_title">Edit Account</string>
+    <string name="account_username">Username</string>
+    <string name="account_password">Password</string>
+    <string name="account_password_keep">Password (leave blank to keep)</string>
+    <string name="account_display_name">Display Name (optional)</string>
+    <string name="account_server">Server</string>
+    <string name="account_server_custom">Custom</string>
+    <string name="account_domain">Domain / IP</string>
+    <string name="account_port">Port</string>
+    <string name="account_port_error_required">Port required</string>
+    <string name="account_port_error_invalid">Must be a number</string>
+    <string name="account_port_error_range">Must be 1–65535</string>
+    <string name="account_set_default">Set as default account</string>
+    <string name="account_save">Save</string>
+
+    <!-- Accounts list -->
+    <string name="accounts_title">Accounts</string>
+    <string name="accounts_registered">Registered</string>
+    <string name="accounts_not_registered">Not registered</string>
+    <string name="accounts_delete_title">Delete Account</string>
+    <string name="accounts_delete_message">Remove \"%s\"? This cannot be undone.</string>
+    <string name="accounts_set_default">Set as default</string>
+    <string name="accounts_delete_confirm">Delete</string>
+
+    <!-- Call screen -->
+    <string name="call_failed_title">Call Failed</string>
+    <string name="call_failed_unknown">Unknown error</string>
+    <string name="call_back">Back</string>
+    <string name="call_unknown_party">Unknown</string>
+    <string name="call_on_hold">On Hold</string>
+    <string name="call_calling">Calling…</string>
+    <string name="call_ringing">Ringing…</string>
+    <string name="call_mute">Mute</string>
+    <string name="call_unmute">Unmute</string>
+    <string name="call_speaker">Speaker</string>
+    <string name="call_earpiece">Earpiece</string>
+    <string name="call_hold">Hold</string>
+    <string name="call_resume">Resume</string>
+    <string name="call_transfer">Transfer</string>
+    <string name="call_dialpad_show">Dialpad</string>
+    <string name="call_dialpad_hide">Hide Pad</string>
+    <string name="call_hang_up">Hang Up</string>
+    <string name="call_transfer_title">Transfer Call</string>
+    <string name="call_transfer_hint">Extension or Number</string>
+    <string name="call_transfer_action">Transfer</string>
+
+    <!-- Notifications (used via getString() in SipService) -->
+    <string name="notif_sip_title">VoIP Associates</string>
+    <string name="notif_sip_connecting">Connecting…</string>
+    <string name="notif_sip_registered">Registered</string>
+    <string name="notif_sip_not_registered">Not registered</string>
+    <string name="notif_sip_reg_failed">Registration failed — check settings</string>
+    <string name="notif_channel_sip_name">SIP Connection</string>
+    <string name="notif_channel_sip_desc">Keeps your SIP connection alive</string>
+    <string name="notif_channel_incoming_name">Incoming Calls</string>
+    <string name="notif_channel_incoming_desc">Incoming SIP call alerts</string>
+    <string name="notif_incoming_title">Incoming Call</string>
+    <string name="notif_incoming_text">From: %s</string>
+    <string name="notif_answer">Answer</string>
+    <string name="notif_decline">Decline</string>
+    <string name="notif_channel_missed_name">Missed Calls</string>
+    <string name="notif_channel_missed_desc">Missed call alerts</string>
+    <string name="notif_missed_title_one">Missed call</string>
+    <string name="notif_missed_title_many">%d missed calls</string>
+    <string name="notif_missed_text">From: %s</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+
+    <!-- Incoming Call Screen -->
+    <string name="incoming_call_label">Incoming Call</string>
+    <string name="incoming_answer">Answer</string>
+    <string name="incoming_decline">Decline</string>
+
+    <!-- Dialer Screen -->
+    <string name="dialer_number_hint">Enter number to call</string>
+    <string name="dialer_call">Call</string>
+    <string name="dialer_delete">Delete digit</string>
+    <string name="dialer_connected_server">Connected: %s</string>
+    <string name="dialer_not_registered">Not registered — check Settings</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_accounts_title">Accounts</string>
+    <string name="settings_accounts_subtitle">Manage SIP accounts</string>
+    <string name="settings_audio_title">Audio &amp; Codecs</string>
+    <string name="settings_audio_subtitle">Configure audio codecs</string>
+    <string name="settings_dialer_title">Dialer Settings</string>
+    <string name="settings_dialer_subtitle">DTMF tones and haptic feedback</string>
+
+    <!-- Audio Settings -->
+    <string name="audio_codecs_section">Audio Codecs</string>
+    <string name="audio_codecs_desc">Enable or reorder. Higher entries are preferred during call negotiation.</string>
+    <string name="audio_priority">Priority %d</string>
+    <string name="audio_move_up">Move up</string>
+    <string name="audio_move_down">Move down</string>
+
+    <!-- Dialer Settings -->
+    <string name="dialer_dtmf_label">DTMF Tones</string>
+    <string name="dialer_dtmf_desc">Play audio tones when pressing dial keys</string>
+    <string name="dialer_haptic_label">Haptic Feedback</string>
+    <string name="dialer_haptic_desc">Vibrate on keypad press</string>
+
+    <!-- Call History -->
+    <string name="history_empty">No call history yet</string>
+    <string name="history_redial">Redial</string>
+    <string name="history_delete_title">Delete entry</string>
+    <string name="history_delete_message">Remove this call from history?</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_incoming">Incoming</string>
+    <string name="history_filter_outgoing">Outgoing</string>
+    <string name="history_filter_missed">Missed</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dialer">Dialer</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Account password visibility -->
+    <string name="account_password_show">Show password</string>
+    <string name="account_password_hide">Hide password</string>
+</resources>
